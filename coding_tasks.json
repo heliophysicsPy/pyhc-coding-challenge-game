@@ -65,7 +65,7 @@
             {
                 "task_number": 13,
                 "title": "Identify PyHC Package License Types",
-                "description": "Find the software license in each core PyHC package repository and report what kind of license it is: HAPI Client, PlasmaPy, pySPEDAS, SpacePy, and SunPy.",
+                "description": "Find the software license in each core PyHC package repository and report what kind of license it is: HAPI Client, PlasmaPy, pySPEDAS, and SunPy.",
                 "hint": "Check the packages' GitHub repos."
             },
             {
