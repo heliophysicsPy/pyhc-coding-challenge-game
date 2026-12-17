@@ -84,7 +84,7 @@ PlasmaPy [12] (maintainer feedback from issue #6 applied; re-review pending)
 Misc. (cross-package or not a PyHC lib) [6]
   - 11 [Rung 1] Count Closed PyHC Package Issues (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
   - 12 [Rung 1] Find PyHC Package Repository Contribution Rules (PlasmaPy, pysat, pySPEDAS)
-  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
+  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, pysat, pySPEDAS, SunPy)
   - 24 [Rung 2] Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, pysat, SpacePy, SunPy)
   - 37 [Rung 3] Time String Conversions (datetime/pytz/dateutil)
   - 48 [Rung 5] Interpolating Time (HAPI; SpacePy; pandas/NumPy)

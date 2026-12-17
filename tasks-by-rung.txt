@@ -11,7 +11,7 @@ Rung 1
 - 10 — List Available SunPy Instruments — SunPy (Fido/attrs)
 - 11 — Count Closed PyHC Package Issues — HAPI Client; PlasmaPy; pysat; pySPEDAS; SpacePy; SunPy
 - 12 — Find PyHC Package Repository Contribution Rules — PlasmaPy; pysat; pySPEDAS
-- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; pysat; pySPEDAS; SpacePy; SunPy
+- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; pysat; pySPEDAS; SunPy
 - 14 — Converting Ticktock to Astropy Time — SpacePy (Ticktock/Astropy Time)
 - 52 — Read a JSON-Headed ASCII File — SpacePy (datamodel/readJSONheadedASCII)
 
