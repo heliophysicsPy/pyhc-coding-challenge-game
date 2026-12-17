@@ -418,7 +418,7 @@
                 "task_number": 50,
                 "title": "Compute OMNI Plasma Beta with PlasmaPy",
                 "description": "Using the HAPI client, download the following OMNI data from CDAWeb for 2003-09-01T00:00:00Z to 2003-09-02T00:00:00Z: ABS_B1800, T1800, N1800, and Beta1800. Convert the magnetic field, proton temperature, and proton density arrays into Astropy quantities, use PlasmaPy's `beta()` to calculate plasma beta at each timestamp, then plot your PlasmaPy beta time series together with the OMNI Beta1800 time series. The two curves will not line up — explain why.",
-                "hint": "Use `hapi()`, `hapitime2datetime()`, and PlasmaPy's `beta()`. The HAPI metadata contains parameter units and fill values. Compare PlasmaPy's single-species formula `n*k_B*T / (B^2 / (2*mu_0))` with OMNI's definition `[(T*4.16e-5) + 5.34] * Np / B^2`. PlasmaPy's `beta()` only accounts for proton thermal pressure, while OMNI's `Beta1800` adds a fixed electron contribution — so expect the PlasmaPy series to sit below OMNI's."
+                "hint": "Use `hapi()`, `hapitime2datetime()`, and PlasmaPy's `beta()`. The HAPI metadata contains parameter units and fill values. Compare PlasmaPy's single-species formula `n*k_B*T / (B^2 / (2*mu_0))` with OMNI's definition `[(T*4.16e-5) + 5.34] * Np / B^2`. PlasmaPy's `beta()` only accounts for proton thermal pressure, while OMNI's `Beta1800` uses a larger temperature coefficient and adds a fixed electron contribution — so expect the PlasmaPy series to sit below OMNI's."
             },
             {
                 "title": "Tracking MMS from Bear Mountain",
