@@ -32,6 +32,8 @@ or:
 
 2. Task 22 is internally inconsistent and should be treated as out-of-date.
 
+Update: No longer applies. Task 22 was removed, along with the other pysat tasks, in PR #9 because pysat is no longer participating in the challenge.
+
 The title says pysatNASA, the description says pysatSpaceWeather, and the code still contains unresolved TODO comments about switching to pysatNASA.
 
 Evidence:
