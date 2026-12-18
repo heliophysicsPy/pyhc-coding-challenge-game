@@ -53,20 +53,20 @@
             {
                 "task_number": 11,
                 "title": "Count Closed PyHC Package Issues",
-                "description": "Find and report the number of closed issues for these core PyHC packages: HAPI Client, PlasmaPy, pySPEDAS, SpacePy, and SunPy.",
-                "hint": "Check the packages' GitHub pages."
+                "description": "Report the number of closed GitHub issues for HAPI Client, PlasmaPy, pySPEDAS, SpacePy and SunPy. Exclude pull requests and record when you checked.",
+                "hint": "Use the filters `is:issue is:closed` on each repository’s Issues tab."
             },
             {
                 "task_number": 12,
                 "title": "Find PyHC Package Repository Contribution Rules",
-                "description": "Find and give the link to the contribution rules for the following PyHC packages: PlasmaPy and pySPEDAS.",
-                "hint": "Check the packages' GitHub repos."
+                "description": "Link to the contribution guidelines for PlasmaPy and pySPEDAS.",
+                "hint": "Look for a contributing guide in each GitHub repository."
             },
             {
                 "task_number": 13,
                 "title": "Identify PyHC Package License Types",
-                "description": "Find the software license in each core PyHC package repository and report what kind of license it is: HAPI Client, PlasmaPy, pySPEDAS, and SunPy.",
-                "hint": "Check the packages' GitHub repos."
+                "description": "Identify the license type for HAPI Client, PlasmaPy, pySPEDAS and SunPy. Link to each repository’s license file.",
+                "hint": "Check each project’s license terms and distinguish the license type from the copyright holder."
             },
             {
                 "title": "Converting Ticktock to Astropy Time",
@@ -130,8 +130,8 @@
             {
                 "task_number": 24,
                 "title": "Find the Citations for PyHC Package Repositories",
-                "description": "Find and report both the APA citation and DOI for the following PyHC packages: HAPI Client, PlasmaPy, SpacePy, SunPy.",
-                "hint": "Check Zenodo."
+                "description": "Report an APA citation and release DOI for each of these software releases on Zenodo: HAPI Client v0.2.1, PlasmaPy 2026.2.0, SpacePy 0.4.1 and SunPy 5.1.1.",
+                "hint": "Choose the specified release in Zenodo’s version list. The project DOI can point to a different version."
             },
             {
                 "title": "Reading MMS Quaternion Metadata",

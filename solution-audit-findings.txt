@@ -1,6 +1,14 @@
 PyHC Challenge Ladder Solution Audit Findings
 Generated: 2026-04-10
 
+The findings and line numbers below are historical. For the notebooks before
+the Winter School changes, see https://github.com/heliophysicsPy/pyhc-coding-challenge-game/tree/9dd425f/solutions
+
+2026-12-18 update for findings 5–7
+- Task 24 now names the exact releases and formats citations from their DOIs.
+- Task 13 omits SpacePy and links each remaining license.
+- Task 11 now queries closed issues, excluding pull requests, and prints the time.
+
 Scope:
 Audited the current solution notebooks in this repo against the local current PyHC package checkouts in ../pyhc-chat-cli/pyhc_packages and the maintained summer-school materials in ../summer-school-24 on the 2026-updates branch. No solution notebooks were edited.
 

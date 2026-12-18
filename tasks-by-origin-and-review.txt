@@ -1,13 +1,14 @@
 Task provenance and maintainer review tracker
 
 Notes
+- Winter School (2026-12-18, #3, #7 and #9): retired tasks 7, 8, 21, 22, 35, 53, 58, 59, 63, 64, 68 and 69. Preserve the gaps for past reviews. Tasks 11–13 and 24 keep their IDs.
 - This file tracks two independent things: provenance and maintainer review.
 - A task may appear in both the "AI-generated" section and the "Maintainer-reviewed/approved" section.
 - Tasks not listed under "AI-generated" are currently treated as pre-tracker / not marked AI-generated.
 - "Maintainer feedback applied" lists tasks a maintainer asked to change that have since been revised; they move to "Maintainer-reviewed/approved" once the maintainer signs off on the revisions.
 - PlasmaPy (issue #6): maintainer feedback from 2026-09-25 was applied on 2026-10-23. Tasks 50 and 75 were deferred by the maintainer and 56 received no comment, so those three are still awaiting a first review.
 
-AI-generated [28] (all currently pending maintainer review)
+AI-generated [28]
 - 4 - Reading Basic Particle Information - PlasmaPy
 - 14 - Converting Ticktock to Astropy Time - SpacePy
 - 18 - Reading Particle Attributes - PlasmaPy
