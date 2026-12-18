@@ -67,7 +67,7 @@ SpacePy [12] (2024 MMS/time/coords materials; maintainer review pending)
   - 72 Model Epoch-Dependent Cutoff Rigidity
   - 73 Compare SWMF North/South IMF Runs
 
-PlasmaPy [12] (maintainer feedback from issue #6 applied; re-review pending)
+PlasmaPy [12] (#6 and #8 reviewed, follow-up proposals for 50, 56 and 75 pending)
   - 4 Reading Basic Particle Information
   - 18 Reading Particle Attributes
   - 29 Ionization and Recombination with Particle Objects
