@@ -25,20 +25,6 @@ pySPEDAS [11] (Updated notebooks expected by March 31)
   - 43 T89 Field Modeling Versus THEMIS Observations
   - 44 T96 Field Modeling Versus MMS Observations
 
-pysat (includes pysatMadrigal/pysatNASA/pysatSpaceWeather/pysatSeasons) [12]
-  - 7 Set the pysat "data_dirs" Parameter
-  - 8 Display Available pysatMadrigal Instruments
-  - 21 Print a Test pysat Instrument
-  - 22 Register pysatNASA Instruments with pysat
-  - 35 Create an ICON IVM Instrument and Load Data
-  - 53 Load a Specific pysat Test Date
-  - 58 Plot ACE SWEPAM Variables
-  - 59 Iterate Over pysat Testing Orbits
-  - 63 Round-Trip Testing Data Through netCDF
-  - 64 Plot ICON MIGHTI Winds
-  - 68 Summarize ICON IVM by Orbit
-  - 69 Bin ICON IVM with pysatSeasons
-
 SunPy [12]
   - 9 List Available SunPy Remote Data Sources
   - 10 List Available SunPy Instruments
@@ -82,9 +68,9 @@ PlasmaPy [12] (maintainer feedback from issue #6 applied; re-review pending)
   - 75 Find Beta-Equals-One Field Strength
 
 Misc. (cross-package or not a PyHC lib) [6]
-  - 11 Count Closed PyHC Package Issues (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
-  - 12 Find PyHC Package Repository Contribution Rules (PlasmaPy, pysat, pySPEDAS)
-  - 13 Identify PyHC Package License Types (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
-  - 24 Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, pysat, SpacePy, SunPy)
+  - 11 Count Closed PyHC Package Issues (HAPI, PlasmaPy, pySPEDAS, SpacePy, SunPy)
+  - 12 Find PyHC Package Repository Contribution Rules (PlasmaPy, pySPEDAS)
+  - 13 Identify PyHC Package License Types (HAPI, PlasmaPy, pySPEDAS, SunPy)
+  - 24 Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, SpacePy, SunPy)
   - 37 Time String Conversions (datetime/pytz/dateutil)
   - 48 Interpolating Time (HAPI; SpacePy; pandas/NumPy)

@@ -25,20 +25,6 @@ pySPEDAS [11] (Updated notebooks expected by March 31)
   - 43 [Rung 4] T89 Field Modeling Versus THEMIS Observations
   - 44 [Rung 4] T96 Field Modeling Versus MMS Observations
 
-pysat (includes pysatMadrigal/pysatNASA/pysatSpaceWeather/pysatSeasons) [12]
-  - 7 [Rung 1] Set the pysat "data_dirs" Parameter
-  - 8 [Rung 1] Display Available pysatMadrigal Instruments
-  - 21 [Rung 2] Print a Test pysat Instrument
-  - 22 [Rung 2] Register pysatNASA Instruments with pysat
-  - 35 [Rung 3] Create an ICON IVM Instrument and Load Data
-  - 53 [Rung 2] Load a Specific pysat Test Date
-  - 58 [Rung 3] Plot ACE SWEPAM Variables
-  - 59 [Rung 3] Iterate Over pysat Testing Orbits
-  - 63 [Rung 4] Round-Trip Testing Data Through netCDF
-  - 64 [Rung 4] Plot ICON MIGHTI Winds
-  - 68 [Rung 5] Summarize ICON IVM by Orbit
-  - 69 [Rung 5] Bin ICON IVM with pysatSeasons
-
 SunPy [12]
   - 9 [Rung 1] List Available SunPy Remote Data Sources
   - 10 [Rung 1] List Available SunPy Instruments
@@ -82,9 +68,9 @@ PlasmaPy [12] (maintainer feedback from issue #6 applied; re-review pending)
   - 75 [Rung 5] Find Beta-Equals-One Field Strength
 
 Misc. (cross-package or not a PyHC lib) [6]
-  - 11 [Rung 1] Count Closed PyHC Package Issues (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
-  - 12 [Rung 1] Find PyHC Package Repository Contribution Rules (PlasmaPy, pysat, pySPEDAS)
-  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, pysat, pySPEDAS, SpacePy, SunPy)
-  - 24 [Rung 2] Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, pysat, SpacePy, SunPy)
+  - 11 [Rung 1] Count Closed PyHC Package Issues (HAPI, PlasmaPy, pySPEDAS, SpacePy, SunPy)
+  - 12 [Rung 1] Find PyHC Package Repository Contribution Rules (PlasmaPy, pySPEDAS)
+  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, pySPEDAS, SunPy)
+  - 24 [Rung 2] Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, SpacePy, SunPy)
   - 37 [Rung 3] Time String Conversions (datetime/pytz/dateutil)
   - 48 [Rung 5] Interpolating Time (HAPI; SpacePy; pandas/NumPy)
