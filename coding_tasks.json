@@ -314,8 +314,8 @@
             },
             {
                 "title": "Transforming MMS FGM Data to GSM",
-                "description": "Using the 2020-10-11 MMS1 MEC and survey FGM data, plot the original DMPA magnetic field components with SpacePy from 10:00 to 14:00 UTC. Interpolate the three components to MEC timestamps, rotate them to GSM and overlay the GSM components on the same axes. Label both frames.",
-                "hint": "Load both files with `fromCDF()`. Start with the FGM container’s `plot()` method for `mms1_fgm_b_dmpa_srvy_l2` and reuse the returned figure’s axes. The fourth column is magnitude. Compose the DMPA to ECI and ECI to GSM quaternions.",
+                "description": "Using the 2020-10-11 MMS1 MEC and survey FGM data, plot the original DMPA magnetic field components and total field strength with SpacePy from 10:00 to 14:00 UTC. Interpolate the three components to overlapping MEC timestamps, rotate them to GSM and overlay the GSM components on the same axes. Label both frames.",
+                "hint": "Load both files with `fromCDF()`. Pass `mms1_fgm_b_dmpa_srvy_l2` to the FGM container’s `plot()` method. Use `toolbox.tOverlapHalf()` to select MEC times within the FGM coverage. Compose the DMPA to ECI and ECI to GSM quaternions. The fourth column is a scalar.",
                 "task_number": 47
             },
             {
@@ -327,8 +327,8 @@
             {
                 "task_number": 66,
                 "title": "Plot a Modeled Magnetosphere Slice",
-                "description": "Using SpacePy at 2000-04-06 03:00 UTC, compute the T96 magnetic field in the GSE y = 0 plane over x = −15 to 10 and z = −8 to 8 Earth radii. Exclude points at or below Earth’s surface. Plot the field magnitude, projected direction and Shue magnetopause.",
-                "hint": "Rotate the GEO vectors from `irbempy.get_Bfield()` into GSE before using `quiver`. Use axial symmetry to draw the equatorial profile from `empiricals.getMagnetopause()` in the x–z plane."
+                "description": "Using SpacePy at 2000-04-06 03:00 UTC, plot the T96 magnetic field magnitude in the GSE y = 0 plane over x = −15 to 10 and z = −8 to 8 Earth radii. Exclude points at or below Earth’s surface. Overlay the Shue magnetopause and the x–z projections of four T96 field lines starting on the GSE x-axis at −6, −4, 4 and 6 Earth radii.",
+                "hint": "Use `irbempy.get_Bfield()` for the grid and `irbempy.trace_fieldline()` for the traces. Assign the same time to each point in the returned GEO paths before converting to GSE. Use axial symmetry to draw the profile from `empiricals.getMagnetopause()` in the x–z plane."
             },
             {
                 "task_number": 67,
@@ -381,8 +381,8 @@
             {
                 "task_number": 72,
                 "title": "Model Epoch-Dependent Cutoff Rigidity",
-                "description": "Using SpacePy and the IGRF dipole field, calculate vertical Störmer cutoff rigidity for L shells 2, 3, 4 and 5 every 90 days starting 1980-01-01. Include 2030-01-01 as a final sample. Plot one line per L shell against epoch and show the equivalent proton kinetic energy on a second y-axis.",
-                "hint": "See `SpacePy - Cutoff Rigidities.md` for the centered dipole coefficient. Divide by L² and use a nonlinear secondary axis for the relativistic energy conversion."
+                "description": "Using SpacePy and the IGRF dipole field, calculate vertical Störmer cutoff rigidity for L shells 2, 3, 4 and 5 every 90 days starting on 1980-01-01 and stopping before 2030-01-01. Plot one line per L shell against epoch and show the equivalent proton kinetic energy on a second y-axis.",
+                "hint": "Generate epochs with `spacepy.time.tickrange()`. See `SpacePy - Cutoff Rigidities.md` for the centered dipole coefficient. Divide by L² and use a nonlinear secondary axis for the relativistic energy conversion."
             },
             {
                 "task_number": 73,

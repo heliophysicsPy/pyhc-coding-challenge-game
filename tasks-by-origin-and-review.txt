@@ -3,7 +3,8 @@ Task provenance and maintainer review tracker
 Notes
 - Winter School (2026-12-18, #3, #7 and #9): retired tasks 7, 8, 21, 22, 35, 53, 58, 59, 63, 64, 68 and 69. Preserve the gaps for past reviews. Tasks 11–13 and 24 keep their IDs.
 - This file tracks two independent things: provenance and maintainer review.
-- SpacePy (#5, feedback 2026-12-17, applied 2026-12-18): Jon endorsed 14, 38, 51 and 52. Approval covers the prompt for 52 only. He made no comment on 41. Review the revised 25, 47, 55, 61, 66, 72 and 73 and the six new solutions. Task 66 retains quiver. Task 73 awaits the requested second opinion.
+- SpacePy (#5, feedback 2026-12-17, applied 2026-12-18): Jon endorsed 14, 38, 51 and 52. Approval covers the prompt for 52 only. He made no comment on 41. Review the revised 25, 47, 55, 61, 66, 72 and 73 and the six new solutions.
+- SpacePy (PR #11, review 6417861001, received and applied 2026-12-18): Jon requested changes to 47 (MMS overlap and plot), 66 (field lines) and 72 (90-day cadence). These await re-review. No other tasks received specific comments this round. Task 73 still awaits a second opinion.
 - A task may appear in both the "AI-generated" section and the "Maintainer-reviewed/approved" section.
 - Tasks not listed under "AI-generated" are currently treated as pre-tracker / not marked AI-generated.
 - "Maintainer feedback applied" lists tasks a maintainer asked to change that have since been revised; they move to "Maintainer-reviewed/approved" once the maintainer signs off on the revisions.
