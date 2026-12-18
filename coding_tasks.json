@@ -184,7 +184,7 @@
             {
                 "task_number": 56,
                 "title": "Look Up Radioactive Half-Lives",
-                "description": "Using PlasmaPy, look up the half-lives of carbon-14 (`C-14`) and tritium (`T`). Print both values converted to years.",
+                "description": "Using PlasmaPy, print the half-lives of chlorine-36 (`Cl-36`) and tritium (`T`) in years.",
                 "hint": "Use `plasmapy.particles.half_life()`, then call `.to(u.year)` on each result."
             },
             {
@@ -417,8 +417,8 @@
             {
                 "task_number": 50,
                 "title": "Compute OMNI Plasma Beta with PlasmaPy",
-                "description": "Using the HAPI client, download the following OMNI data from CDAWeb for 2003-09-01T00:00:00Z to 2003-09-02T00:00:00Z: ABS_B1800, T1800, N1800, and Beta1800. Convert the magnetic field, proton temperature, and proton density arrays into Astropy quantities, use PlasmaPy's `beta()` to calculate plasma beta at each timestamp, then plot your PlasmaPy beta time series together with the OMNI Beta1800 time series. The two curves will not line up — explain why.",
-                "hint": "Use `hapi()`, `hapitime2datetime()`, and PlasmaPy's `beta()`. The HAPI metadata contains parameter units and fill values. Compare PlasmaPy's single-species formula `n*k_B*T / (B^2 / (2*mu_0))` with OMNI's definition `[(T*4.16e-5) + 5.34] * Np / B^2`. PlasmaPy's `beta()` only accounts for proton thermal pressure, while OMNI's `Beta1800` adds a fixed electron contribution — so expect the PlasmaPy series to sit below OMNI's."
+                "description": "Use the HAPI client to retrieve hourly CDAWeb `OMNI2_H0_MRG1HR` data for 2003-09-01 UTC. Get `ABS_B1800`, `T1800`, `N1800` and `Beta1800`. Exclude fill values, attach Astropy units to the field, proton temperature and proton density, then calculate proton beta with PlasmaPy. Plot both beta series and explain why their ratio varies.",
+                "hint": "Use `hapi()`, `hapitime2datetime()` and the parameter metadata. With proton inputs, `beta(T, n, B)` gives only the proton contribution. Compare `n*k_B*T / (B^2 / (2*mu_0))` with OMNI’s `[(T*4.16e-5) + 5.34] * Np / B^2` for temperature in K, density in cm^-3 and field in nT. Consider the contributions from alpha particles and electrons."
             },
             {
                 "title": "Tracking MMS from Bear Mountain",
@@ -471,8 +471,8 @@
             {
                 "task_number": 75,
                 "title": "Find Beta-Equals-One Field Strength",
-                "description": "For coronal plasma with `T = 1 MK` and `n = 1e9 cm^-3`, sweep magnetic field strength from `1 G` to `100 G` in log-spaced steps using PlasmaPy's `beta()`. Plot beta versus B on a log-log axis and report the B value where beta is closest to 1.",
-                "hint": "Use `numpy.logspace(0, 2, ...) * u.G`, then `plasmapy.formulary.beta(T, n, B)` with the array B. Plot with matplotlib `loglog` and use `np.argmin(np.abs(beta - 1))`."
+                "description": "For coronal plasma at `T = 2 MK` and `n = 3e8 cm^-3`, use PlasmaPy to plot beta versus magnetic field strength on log-log axes. Sample 201 logarithmically spaced fields from 1 to 100 G. Report the field where beta is closest to 1. Derive the exact crossing and compare relative field errors for 21, 201 and 2,001 samples. Explain the differences.",
+                "hint": "Use `numpy.logspace` and `plasmapy.formulary.beta`. Minimize the absolute difference from unity on each grid. For the analytic check, equate thermal and magnetic pressure using Astropy constants."
             }
         ]
     }
