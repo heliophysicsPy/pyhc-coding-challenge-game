@@ -39,7 +39,7 @@ SunPy [12]
   - 70 [Rung 5] Make a LASCO Running-Difference Movie
   - 71 [Rung 5] Overlay HEK Flare Locations
 
-SpacePy [12] (2024 MMS/time/coords materials; maintainer review pending)
+SpacePy [12] (issue #5 feedback applied, revised tasks and new solutions awaiting review)
   - 14 [Rung 1] Converting Ticktock to Astropy Time
   - 25 [Rung 2] Reading MMS Quaternion Metadata
   - 38 [Rung 3] Rotating MMS Positions from GSE to GSM

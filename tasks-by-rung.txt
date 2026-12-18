@@ -54,9 +54,9 @@ Rung 4
 - 44 — T96 Field Modeling Versus MMS Observations — pySPEDAS/PyTplot (geopack T96)
 - 45 — Make a Movie of Today's SDO AIA Solar Imagery — SunPy
 - 46 — Difference Image — SunPy
-- 47 — Transforming MMS FGM Data to GSM — SpacePy (MMS quaternion workflow)
+- 47 — Transforming MMS FGM Data to GSM — SpacePy (fromCDF, SpaceData.plot, MMS quaternions)
 - 65 — Crop and Mark an AIA Flare Region — SunPy (Map/SkyCoord/submap)
-- 66 — Plot a Modeled Magnetosphere Slice — SpacePy (irbempy/empiricals)
+- 66 — Plot a Modeled Magnetosphere Slice — SpacePy (irbempy, Coords, empiricals)
 - 67 — Rank Coronal Plasma Length Scales — PlasmaPy (formulary/lengths)
 
 Rung 5
@@ -66,7 +66,7 @@ Rung 5
 - 51 — Tracking MMS from Bear Mountain — SpacePy; Astropy (Coords.to_skycoord/AltAz)
 - 70 — Make a LASCO Running-Difference Movie — SunPy (LASCO/MapSequence)
 - 71 — Overlay HEK Flare Locations — SunPy (HEK + AIA + SECCHI)
-- 72 — Model Epoch-Dependent Cutoff Rigidity — SpacePy (Störmer/IGRF)
+- 72 — Model Epoch-Dependent Cutoff Rigidity — SpacePy (vertical Störmer cutoff, IGRF14)
 - 73 — Compare SWMF North/South IMF Runs — SpacePy (pybats/Bats2d/rim/LogFile)
 - 74 — Summarize Ionization States — PlasmaPy (IonizationState)
 - 75 — Find Beta-Equals-One Field Strength — PlasmaPy (formulary/beta)
