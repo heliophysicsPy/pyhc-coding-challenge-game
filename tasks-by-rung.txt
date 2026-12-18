@@ -5,13 +5,11 @@ Rung 1
 - 4 — Reading Basic Particle Information — PlasmaPy
 - 5 — Set SPEDAS_DATA_DIR & Import pySPEDAS, PyTplot — pySPEDAS/PyTplot
 - 6 — Load and Plot MMS FGM data — pySPEDAS/PyTplot
-- 7 — Set the pysat "data_dirs" Parameter — pysat
-- 8 — Display Available pysatMadrigal Instruments — pysatMadrigal (with pysat)
 - 9 — List Available SunPy Remote Data Sources — SunPy (Fido)
 - 10 — List Available SunPy Instruments — SunPy (Fido/attrs)
-- 11 — Count Closed PyHC Package Issues — HAPI Client; PlasmaPy; pysat; pySPEDAS; SpacePy; SunPy
-- 12 — Find PyHC Package Repository Contribution Rules — PlasmaPy; pysat; pySPEDAS
-- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; pysat; pySPEDAS; SpacePy; SunPy
+- 11 — Count Closed PyHC Package Issues — HAPI Client; PlasmaPy; pySPEDAS; SpacePy; SunPy
+- 12 — Find PyHC Package Repository Contribution Rules — PlasmaPy; pySPEDAS
+- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; pySPEDAS; SpacePy; SunPy
 - 14 — Converting Ticktock to Astropy Time — SpacePy (Ticktock/Astropy Time)
 - 52 — Read a JSON-Headed ASCII File — SpacePy (datamodel/readJSONheadedASCII)
 
@@ -22,12 +20,9 @@ Rung 2
 - 18 — Reading Particle Attributes — PlasmaPy
 - 19 — Extract Data From tplot Variables — pySPEDAS/PyTplot
 - 20 — Plot Six Hours of Parker Solar Probe data — pySPEDAS/PyTplot
-- 21 — Print a Test pysat Instrument — pysat
-- 22 — Register pysatNASA Instruments with pysat — pysatNASA (with pysat)
 - 23 — Search for SDO AIA Data — SunPy (Fido)
-- 24 — Find the Citations for PyHC Package Repositories — HAPI Client; PlasmaPy; pysat; SpacePy; SunPy
+- 24 — Find the Citations for PyHC Package Repositories — HAPI Client; PlasmaPy; SpacePy; SunPy
 - 25 — Reading MMS Quaternion Metadata — SpacePy (datamodel/fromCDF)
-- 53 — Load a Specific pysat Test Date — pysat
 - 54 — Search Sampled AIA 304 Å Data — SunPy (Fido/attrs)
 - 55 — Convert GPS Time to UTC — SpacePy (Ticktock/GPS)
 - 56 — Look Up Radioactive Half-Lives — PlasmaPy (particles/half_life)
@@ -43,12 +38,9 @@ Rung 3
 - 32 — PyTplot Plot Customization: Line Colors — pySPEDAS/PyTplot
 - 33 — Magnetic Field Modeling: T89 Model — pySPEDAS (geopack/T89)
 - 34 — Magnetic Field Modeling: T96 model — pySPEDAS (geopack/T96)
-- 35 — Create an ICON IVM Instrument and Load Data — pysatNASA (with pysat)
 - 36 — Plot the Latest Solar Image from SDO AIA — SunPy
 - 37 — Time String Conversions — (standard datetime/pytz; no PyHC package)
 - 38 — Rotating MMS Positions from GSE to GSM — SpacePy (quaternion helpers)
-- 58 — Plot ACE SWEPAM Variables — pysat (with pysatSpaceWeather)
-- 59 — Iterate Over pysat Testing Orbits — pysat (bounds iteration)
 - 60 — Plot a GOES XRS TimeSeries — SunPy (Fido + TimeSeries)
 - 61 — Plot Kp as a Level Plot — SpacePy (omni/levelPlot)
 - 62 — Average Carbon Charge State — PlasmaPy (ParticleList)
@@ -63,8 +55,6 @@ Rung 4
 - 45 — Make a Movie of Today's SDO AIA Solar Imagery — SunPy
 - 46 — Difference Image — SunPy
 - 47 — Transforming MMS FGM Data to GSM — SpacePy (MMS quaternion workflow)
-- 63 — Round-Trip Testing Data Through netCDF — pysat (utils.io)
-- 64 — Plot ICON MIGHTI Winds — pysat (with pysatNASA)
 - 65 — Crop and Mark an AIA Flare Region — SunPy (Map/SkyCoord/submap)
 - 66 — Plot a Modeled Magnetosphere Slice — SpacePy (irbempy/empiricals)
 - 67 — Rank Coronal Plasma Length Scales — PlasmaPy (formulary/lengths)
@@ -74,8 +64,6 @@ Rung 5
 - 49 — Comparing Perspectives: Reproject SDO AIA and STEREO EUVI Solar Images — SunPy (with reproject)
 - 50 — Compute OMNI Plasma Beta with PlasmaPy — PlasmaPy; HAPI Client
 - 51 — Tracking MMS from Bear Mountain — SpacePy; Astropy (Coords.to_skycoord/AltAz)
-- 68 — Summarize ICON IVM by Orbit — pysat (with pysatNASA; orbit_info/custom_attach)
-- 69 — Bin ICON IVM with pysatSeasons — pysat (with pysatSeasons; avg.median2D)
 - 70 — Make a LASCO Running-Difference Movie — SunPy (LASCO/MapSequence)
 - 71 — Overlay HEK Flare Locations — SunPy (HEK + AIA + SECCHI)
 - 72 — Model Epoch-Dependent Cutoff Rigidity — SpacePy (Störmer/IGRF)

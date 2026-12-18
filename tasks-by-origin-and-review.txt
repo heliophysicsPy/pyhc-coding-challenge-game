@@ -7,7 +7,7 @@ Notes
 - "Maintainer feedback applied" lists tasks a maintainer asked to change that have since been revised; they move to "Maintainer-reviewed/approved" once the maintainer signs off on the revisions.
 - PlasmaPy (issue #6): maintainer feedback from 2026-09-25 was applied on 2026-10-23. Tasks 50 and 75 were deferred by the maintainer and 56 received no comment, so those three are still awaiting a first review.
 
-AI-generated [35] (all currently pending maintainer review)
+AI-generated [28] (all currently pending maintainer review)
 - 4 - Reading Basic Particle Information - PlasmaPy
 - 14 - Converting Ticktock to Astropy Time - SpacePy
 - 18 - Reading Particle Attributes - PlasmaPy
@@ -20,23 +20,16 @@ AI-generated [35] (all currently pending maintainer review)
 - 50 - Compute OMNI Plasma Beta with PlasmaPy - PlasmaPy
 - 51 - Tracking MMS from Bear Mountain - SpacePy
 - 52 - Read a JSON-Headed ASCII File - SpacePy
-- 53 - Load a Specific pysat Test Date - pysat
 - 54 - Search Sampled AIA 304 Å Data - SunPy
 - 55 - Convert GPS Time to UTC - SpacePy
 - 56 - Look Up Radioactive Half-Lives - PlasmaPy
 - 57 - Build a Custom Particle - PlasmaPy
-- 58 - Plot ACE SWEPAM Variables - pysat
-- 59 - Iterate Over pysat Testing Orbits - pysat
 - 60 - Plot a GOES XRS TimeSeries - SunPy
 - 61 - Plot Kp as a Level Plot - SpacePy
 - 62 - Average Carbon Charge State - PlasmaPy
-- 63 - Round-Trip Testing Data Through netCDF - pysat
-- 64 - Plot ICON MIGHTI Winds - pysat
 - 65 - Crop and Mark an AIA Flare Region - SunPy
 - 66 - Plot a Modeled Magnetosphere Slice - SpacePy
 - 67 - Rank Coronal Plasma Length Scales - PlasmaPy
-- 68 - Summarize ICON IVM by Orbit - pysat
-- 69 - Bin ICON IVM with pysatSeasons - pysat
 - 70 - Make a LASCO Running-Difference Movie - SunPy
 - 71 - Overlay HEK Flare Locations - SunPy
 - 72 - Model Epoch-Dependent Cutoff Rigidity - SpacePy
@@ -58,14 +51,12 @@ Maintainer feedback applied, awaiting re-review [9]
 Maintainer-reviewed/approved [0]
 - <NONE YET>
 
-Pre-tracker / not marked AI-generated [40]
+Pre-tracker / not marked AI-generated [35]
 - 1 - List Available HAPI Server URLs
 - 2 - List Available CDAWeb Datasets
 - 3 - Reading OMNI HAPI Metadata
 - 5 - Set SPEDAS_DATA_DIR & Import pySPEDAS, PyTplot
 - 6 - Load and Plot MMS FGM data
-- 7 - Set the pysat "data_dirs" Parameter
-- 8 - Display Available pysatMadrigal Instruments
 - 9 - List Available SunPy Remote Data Sources
 - 10 - List Available SunPy Instruments
 - 11 - Count Closed PyHC Package Issues
@@ -76,8 +67,6 @@ Pre-tracker / not marked AI-generated [40]
 - 17 - Reading OMNI HAPI Data
 - 19 - Extract Data From tplot Variables
 - 20 - Plot Six Hours of Parker Solar Probe data
-- 21 - Print a Test pysat Instrument
-- 22 - Register pysatNASA Instruments with pysat
 - 23 - Search for SDO AIA Data
 - 24 - Find the Citations for PyHC Package Repositories
 - 26 - Exploring HAPI Data and Metadata
@@ -87,7 +76,6 @@ Pre-tracker / not marked AI-generated [40]
 - 32 - PyTplot Plot Customization: Line Colors
 - 33 - Magnetic Field Modeling: T89 Model
 - 34 - Magnetic Field Modeling: T96 model
-- 35 - Create an ICON IVM Instrument and Load Data
 - 36 - Plot the Latest Solar Image from SDO AIA
 - 37 - Time String Conversions
 - 39 - Plotting Total Solar Irradiance HAPI Data
