@@ -3,6 +3,8 @@ Task provenance and maintainer review tracker
 Notes
 - Winter School (2026-12-18, #3, #7 and #9): retired tasks 7, 8, 21, 22, 35, 53, 58, 59, 63, 64, 68 and 69. Preserve the gaps for past reviews. Tasks 11–13 and 24 keep their IDs.
 - This file tracks two independent things: provenance and maintainer review.
+- SpacePy (#5, feedback 2026-12-17, applied 2026-12-18): Jon endorsed 14, 38, 51 and 52. Approval covers the prompt for 52 only. He made no comment on 41. Review the revised 25, 47, 55, 61, 66, 72 and 73 and the six new solutions.
+- SpacePy (PR #11, review 6417861001, received and applied 2026-12-18): Jon requested changes to 47 (MMS overlap and plot), 66 (field lines) and 72 (90-day cadence). These await re-review. No other tasks received specific comments this round. Task 73 still awaits a second opinion.
 - A task may appear in both the "AI-generated" section and the "Maintainer-reviewed/approved" section.
 - Tasks not listed under "AI-generated" are currently treated as pre-tracker / not marked AI-generated.
 - "Maintainer feedback applied" lists tasks a maintainer asked to change that have since been revised; they move to "Maintainer-reviewed/approved" once the maintainer signs off on the revisions.
@@ -38,7 +40,7 @@ AI-generated [28]
 - 74 - Summarize Ionization States - PlasmaPy
 - 75 - Find Beta-Equals-One Field Strength - PlasmaPy
 
-Maintainer feedback applied, awaiting re-review [9]
+Maintainer feedback applied, awaiting re-review [16]
 - 4 - Reading Basic Particle Information - PlasmaPy
 - 18 - Reading Particle Attributes - PlasmaPy
 - 29 - Ionization and Recombination with Particle Objects - PlasmaPy
@@ -48,9 +50,19 @@ Maintainer feedback applied, awaiting re-review [9]
 - 62 - Average Carbon Charge State - PlasmaPy
 - 67 - Rank Coronal Plasma Length Scales - PlasmaPy
 - 74 - Summarize Ionization States - PlasmaPy
+- 25 - Reading MMS Quaternion Metadata - SpacePy
+- 47 - Transforming MMS FGM Data to GSM - SpacePy
+- 55 - Convert GPS Time to UTC - SpacePy
+- 61 - Plot Kp as a Level Plot - SpacePy
+- 66 - Plot a Modeled Magnetosphere Slice - SpacePy
+- 72 - Model Epoch-Dependent Cutoff Rigidity - SpacePy
+- 73 - Compare SWMF North/South IMF Runs - SpacePy
 
-Maintainer-reviewed/approved [0]
-- <NONE YET>
+Maintainer-reviewed/approved [4]
+- 14 - Converting Ticktock to Astropy Time - SpacePy
+- 38 - Rotating MMS Positions from GSE to GSM - SpacePy
+- 51 - Tracking MMS from Bear Mountain - SpacePy
+- 52 - Read a JSON-Headed ASCII File - SpacePy
 
 Pre-tracker / not marked AI-generated [35]
 - 1 - List Available HAPI Server URLs
