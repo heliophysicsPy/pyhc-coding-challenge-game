@@ -148,8 +148,8 @@
             {
                 "task_number": 55,
                 "title": "Convert GPS Time to UTC",
-                "description": "Using SpacePy, read `ns71_150621_v1.10.ascii` and convert the first `year` / `decimal_day` GPS timestamp into UTC using `Ticktock` with the GPS dtype.",
-                "hint": "Use `spacepy.datamodel.readJSONheadedASCII()`, `spacepy.time.doy2date`, and `spacepy.time.Ticktock(..., dtype='GPS')`. Read the UTC value from the `.UTC` attribute."
+                "description": "Using SpacePy, read `ns71_150621_v1.10.ascii` and report the first `year` and `decimal_day` timestamp in UTC. The source uses GPS time, which ignores leap seconds.",
+                "hint": "Preserve the fractional day with `doy2date(..., dtobj=True, flAns=True)`. Count seconds since 1980-01-06 00:00:00 GPS, then use `Ticktock(..., dtype='GPS').UTC`."
             },
             {
                 "task_number": 56,
@@ -249,8 +249,8 @@
             {
                 "task_number": 61,
                 "title": "Plot Kp as a Level Plot",
-                "description": "Using SpacePy, build an hourly `tickrange` from 2015-06-21 to 2015-06-28, retrieve OMNI data for that range with `omni.get_omni()`, and produce a Kp level plot using `spacepy.plot.levelPlot()`.",
-                "hint": "Use `spacepy.time.tickrange('2015-06-21','2015-06-28', deltadays=1/24)`, `spacepy.omni.get_omni(ticks)`, and `spacepy.plot.levelPlot(...)`."
+                "description": "Use SpacePy to make a Kp level plot from hourly OMNI samples from 2015-06-21 00:00 UTC through 2015-06-28 00:00 UTC, inclusive.",
+                "hint": "Use `tickrange` with `deltadays=datetime.timedelta(hours=1)`, `omni.get_omni()` and `spacepy.plot.levelPlot()`."
             },
             {
                 "task_number": 62,
@@ -314,8 +314,8 @@
             },
             {
                 "title": "Transforming MMS FGM Data to GSM",
-                "description": "Using the MMS MEC and FGM CDF files for `2020-10-11`, interpolate `mms1_fgm_b_dmpa_srvy_l2` onto the MEC timestamps, transform the magnetic field vector from DMPA to GSM, and plot the DMPA and GSM components side by side from `10:00` to `14:00` UTC.",
-                "hint": "Use `pycdf.CDF()`, `tOverlapHalf()`, `interpol()`, and the quaternion helpers.",
+                "description": "Using the 2020-10-11 MMS1 MEC and survey FGM data, plot the original DMPA magnetic field components and total field strength with SpacePy from 10:00 to 14:00 UTC. Interpolate the three components to overlapping MEC timestamps, rotate them to GSM and overlay the GSM components on the same axes. Label both frames.",
+                "hint": "Load both files with `fromCDF()`. Pass `mms1_fgm_b_dmpa_srvy_l2` to the FGM container’s `plot()` method. Use `toolbox.tOverlapHalf()` to select MEC times within the FGM coverage. Compose the DMPA to ECI and ECI to GSM quaternions. The fourth column is a scalar.",
                 "task_number": 47
             },
             {
@@ -327,8 +327,8 @@
             {
                 "task_number": 66,
                 "title": "Plot a Modeled Magnetosphere Slice",
-                "description": "Using SpacePy at epoch 2000-04-06, compute the T96 magnetic field on a GSE meridional grid spanning `x = -15` to `10` Re, `z = -8` to `8` Re, at `y = 0`. Plot the field magnitude with vector direction overlaid, and overlay the Shue magnetopause.",
-                "hint": "Use `spacepy.irbempy.get_Bfield` and `spacepy.empiricals.getMagnetopause`. Use matplotlib `quiver` for the vector overlay."
+                "description": "Using SpacePy at 2000-04-06 03:00 UTC, plot the T96 magnetic field magnitude in the GSE y = 0 plane over x = −15 to 10 and z = −8 to 8 Earth radii. Exclude points at or below Earth’s surface. Overlay the Shue magnetopause and the x–z projections of four T96 field lines starting on the GSE x-axis at −6, −4, 4 and 6 Earth radii.",
+                "hint": "Use `irbempy.get_Bfield()` for the field strength and `irbempy.trace_fieldline()` for the traces. Assign the same time to each point in the returned GEO paths before converting to GSE. Use axial symmetry to draw the profile from `empiricals.getMagnetopause()` in the x–z plane."
             },
             {
                 "task_number": 67,
@@ -381,14 +381,14 @@
             {
                 "task_number": 72,
                 "title": "Model Epoch-Dependent Cutoff Rigidity",
-                "description": "Using SpacePy, compute Störmer cutoff rigidity at epochs from 1900-01-01 to 2025-01-01 in 90-day steps, for L shells of 2, 3, 4, and 5, using IGRF dipole moments. Plot cutoff rigidity versus epoch with one line per L shell, and add a secondary y-axis showing the equivalent proton energy.",
-                "hint": "Follow the workflow in `SpacePy - Cutoff Rigidities.md`. Iterate over epochs and L shells, and use matplotlib `twinx` for the proton-energy axis."
+                "description": "Using SpacePy and the IGRF dipole field, calculate vertical Störmer cutoff rigidity for L shells 2, 3, 4 and 5 every 90 days starting on 1980-01-01 and stopping before 2030-01-01. Plot one line per L shell against epoch and show the equivalent proton kinetic energy on a second y-axis.",
+                "hint": "Generate epochs with `spacepy.time.tickrange()`. See `SpacePy - Cutoff Rigidities.md` for the centered dipole coefficient. Divide by L² and use a nonlinear secondary axis for the relativistic energy conversion."
             },
             {
                 "task_number": 73,
                 "title": "Compare SWMF North/South IMF Runs",
-                "description": "Open the northward and southward IMF SWMF tutorial outputs from `swmf_ssi_north` and `swmf_ssi_south`. For each case, load `GM/y=0_mhd_1_e20150321-060040-000_20150321-060510-000.outs` with `pybats.bats.Bats2d`, the matching `IE/it{time}_000.idl.gz` files with `pybats.rim.Iono`, and `GM/log_e20150321-054500.log` with `pybats.LogFile`. Compare pressure and FAC panels and Dst traces between the two IMF cases.",
-                "hint": "Use `spacepy.pybats.bats.Bats2d`, `spacepy.pybats.rim.Iono`, and `spacepy.pybats.LogFile`. Iterate IE files using each MHD frame's timestamp formatted as `IE/it{t_now:%y%m%d_%H%M%S}_000.idl.gz`."
+                "description": "Compare the northward and southward IMF runs in `swmf_ssi_north` and `swmf_ssi_south`. For each frame of `GM/y=0_mhd_1_e20150321-060040-000_20150321-060510-000.outs`, plot the MHD pressure and matching northern ionospheric field-aligned current from the Ridley Ionosphere Model. Plot Dst from both `GM/log_e20150321-054500.log` files. Describe how the two cases differ.",
+                "hint": "Use `spacepy.pybats.bats.Bats2d`, `spacepy.pybats.rim.Iono` and `spacepy.pybats.LogFile`. Match each MHD frame time t to `IE/it{t:%y%m%d_%H%M%S}_000.idl.gz`. Use common color limits across cases."
             },
             {
                 "task_number": 74,
