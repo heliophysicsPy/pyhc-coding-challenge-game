@@ -328,7 +328,7 @@
                 "task_number": 66,
                 "title": "Plot a Modeled Magnetosphere Slice",
                 "description": "Using SpacePy at 2000-04-06 03:00 UTC, plot the T96 magnetic field magnitude in the GSE y = 0 plane over x = −15 to 10 and z = −8 to 8 Earth radii. Exclude points at or below Earth’s surface. Overlay the Shue magnetopause and the x–z projections of four T96 field lines starting on the GSE x-axis at −6, −4, 4 and 6 Earth radii.",
-                "hint": "Use `irbempy.get_Bfield()` for the grid and `irbempy.trace_fieldline()` for the traces. Assign the same time to each point in the returned GEO paths before converting to GSE. Use axial symmetry to draw the profile from `empiricals.getMagnetopause()` in the x–z plane."
+                "hint": "Use `irbempy.get_Bfield()` for the field strength and `irbempy.trace_fieldline()` for the traces. Assign the same time to each point in the returned GEO paths before converting to GSE. Use axial symmetry to draw the profile from `empiricals.getMagnetopause()` in the x–z plane."
             },
             {
                 "task_number": 67,
