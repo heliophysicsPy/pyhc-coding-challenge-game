@@ -8,7 +8,9 @@ Notes
 - A task may appear in both the "AI-generated" section and the "Maintainer-reviewed/approved" section.
 - Tasks not listed under "AI-generated" are currently treated as pre-tracker / not marked AI-generated.
 - "Maintainer feedback applied" lists tasks a maintainer asked to change that have since been revised; they move to "Maintainer-reviewed/approved" once the maintainer signs off on the revisions.
-- PlasmaPy (issue #6): maintainer feedback from 2026-09-25 was applied on 2026-10-23. Tasks 50 and 75 were deferred by the maintainer and 56 received no comment, so those three are still awaiting a first review.
+- PlasmaPy (issue #6): maintainer feedback from 2026-09-25 was applied on 2026-10-23. Nick deferred 50 and 75 and did not comment on 56 in that round.
+- On 2026-12-18, applied Nick’s #8 follow-up on 50, 56 and 75. He considered the questions sufficient. The nine earlier revisions remain listed pending explicit sign-off on those choices.
+- New proposals awaiting review (2026-12-18): clarify the proton inputs and legend in 50, use Cl-36 in 56 and compare grid errors in 75. Jon Vandegriff endorsed the original Rung 5 placement of 50 in #1 on 2026-11-09. The new wording and solutions still need review.
 
 AI-generated [28]
 - 4 - Reading Basic Particle Information - PlasmaPy

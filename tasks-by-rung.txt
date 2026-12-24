@@ -25,7 +25,7 @@ Rung 2
 - 25 — Reading MMS Quaternion Metadata — SpacePy (datamodel/fromCDF)
 - 54 — Search Sampled AIA 304 Å Data — SunPy (Fido/attrs)
 - 55 — Convert GPS Time to UTC — SpacePy (Ticktock/GPS)
-- 56 — Look Up Radioactive Half-Lives — PlasmaPy (particles/half_life)
+- 56 — Look Up Radioactive Half-Lives — PlasmaPy (particles/half_life, Cl-36 and T)
 - 57 — Build a Custom Particle — PlasmaPy (CustomParticle)
 
 Rung 3
@@ -62,11 +62,11 @@ Rung 4
 Rung 5
 - 48 — Interpolating Time — HAPI Client; SpacePy (toolbox interpol); plus pandas/NumPy interpolation
 - 49 — Comparing Perspectives: Reproject SDO AIA and STEREO EUVI Solar Images — SunPy (with reproject)
-- 50 — Compute OMNI Plasma Beta with PlasmaPy — PlasmaPy; HAPI Client
+- 50 — Compute OMNI Plasma Beta with PlasmaPy — PlasmaPy (formulary/beta), HAPI Client (OMNI2_H0_MRG1HR)
 - 51 — Tracking MMS from Bear Mountain — SpacePy; Astropy (Coords.to_skycoord/AltAz)
 - 70 — Make a LASCO Running-Difference Movie — SunPy (LASCO/MapSequence)
 - 71 — Overlay HEK Flare Locations — SunPy (HEK + AIA + SECCHI)
 - 72 — Model Epoch-Dependent Cutoff Rigidity — SpacePy (tickrange, vertical Störmer cutoff, IGRF14)
 - 73 — Compare SWMF North/South IMF Runs — SpacePy (pybats/Bats2d/rim/LogFile)
 - 74 — Summarize Ionization States — PlasmaPy (IonizationState)
-- 75 — Find Beta-Equals-One Field Strength — PlasmaPy (formulary/beta)
+- 75 — Find Beta-Equals-One Field Strength — PlasmaPy (formulary/beta, Astropy constants)
