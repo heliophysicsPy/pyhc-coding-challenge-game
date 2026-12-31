@@ -3,13 +3,13 @@ Rung 1
 - 2 — List Available CDAWeb Datasets — HAPI Client
 - 3 — Reading OMNI HAPI Metadata — HAPI Client
 - 4 — Reading Basic Particle Information — PlasmaPy
-- 5 — Set SPEDAS_DATA_DIR & Import pySPEDAS, PyTplot — pySPEDAS/PyTplot
-- 6 — Load and Plot MMS FGM data — pySPEDAS/PyTplot
+- 5 — Set SPEDAS_DATA_DIR & Import PySPEDAS — PySPEDAS
+- 6 — Load and Plot MMS FGM data — PySPEDAS
 - 9 — List Available SunPy Remote Data Sources — SunPy (Fido)
 - 10 — List Available SunPy Instruments — SunPy (Fido/attrs)
-- 11 — Count Closed PyHC Package Issues — HAPI Client; PlasmaPy; pySPEDAS; SpacePy; SunPy
-- 12 — Find PyHC Package Repository Contribution Rules — PlasmaPy; pySPEDAS
-- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; pySPEDAS; SunPy
+- 11 — Count Closed PyHC Package Issues — HAPI Client; PlasmaPy; PySPEDAS; SpacePy; SunPy
+- 12 — Find PyHC Package Repository Contribution Rules — PlasmaPy; PySPEDAS
+- 13 — Identify PyHC Package License Types — HAPI Client; PlasmaPy; PySPEDAS; SunPy
 - 14 — Converting Ticktock to Astropy Time — SpacePy (Ticktock/Astropy Time)
 - 52 — Read a JSON-Headed ASCII File — SpacePy (datamodel/readJSONheadedASCII)
 
@@ -18,8 +18,8 @@ Rung 2
 - 16 — Reading ACE HAPI Data — HAPI Client
 - 17 — Reading OMNI HAPI Data — HAPI Client
 - 18 — Reading Particle Attributes — PlasmaPy
-- 19 — Extract Data From tplot Variables — pySPEDAS/PyTplot
-- 20 — Plot Six Hours of Parker Solar Probe data — pySPEDAS/PyTplot
+- 19 — Extract Data From tplot Variables — PySPEDAS
+- 20 — Plot Six Hours of Parker Solar Probe data — PySPEDAS
 - 23 — Search for SDO AIA Data — SunPy (Fido)
 - 24 — Find the Citations for PyHC Package Repositories — HAPI Client; PlasmaPy; SpacePy; SunPy
 - 25 — Reading MMS Quaternion Metadata — SpacePy (datamodel/fromCDF)
@@ -31,13 +31,13 @@ Rung 2
 Rung 3
 - 26 — Exploring HAPI Data and Metadata — HAPI Client
 - 27 — Plotting HAPI Data — HAPI Client (hapiplot)
-- 28 — Plot HAPI data with pySPEDAS/PyTplot — pySPEDAS/PyTplot (pyhapi)
+- 28 — Plot HAPI data with PySPEDAS — PySPEDAS
 - 29 — Ionization and Recombination with Particle Objects — PlasmaPy
 - 30 — Calculating CNO-Cycle Fusion Energy — PlasmaPy
-- 31 — pySPEDAS/PyTplot: Use Simple Analysis Tool — pySPEDAS/PyTplot
-- 32 — PyTplot Plot Customization: Line Colors — pySPEDAS/PyTplot
-- 33 — Magnetic Field Modeling: T89 Model — pySPEDAS (geopack/T89)
-- 34 — Magnetic Field Modeling: T96 model — pySPEDAS (geopack/T96)
+- 31 — PySPEDAS: Use Simple Analysis Tool — PySPEDAS
+- 32 — PySPEDAS Plot Customization: Line Colors — PySPEDAS
+- 33 — Magnetic Field Modeling: T89 Model — PySPEDAS (geopack/T89)
+- 34 — Magnetic Field Modeling: T96 model — PySPEDAS (geopack/T96)
 - 36 — Plot the Latest Solar Image from SDO AIA — SunPy
 - 37 — Time String Conversions — (standard datetime/pytz; no PyHC package)
 - 38 — Rotating MMS Positions from GSE to GSM — SpacePy (quaternion helpers)
@@ -50,8 +50,8 @@ Rung 4
 - 40 — Converting to Pandas DataFrame — HAPI Client (hapitime2datetime)
 - 41 — Coordinate Transform with SpacePy — HAPI Client; SpacePy
 - 42 — Solar Wind Plasma Scales — PlasmaPy
-- 43 — T89 Field Modeling Versus THEMIS Observations — pySPEDAS/PyTplot (geopack T89)
-- 44 — T96 Field Modeling Versus MMS Observations — pySPEDAS/PyTplot (geopack T96)
+- 43 — T89 Field Modeling Versus THEMIS Observations — PySPEDAS (geopack T89)
+- 44 — T96 Field Modeling Versus MMS Observations — PySPEDAS (geopack T96)
 - 45 — Make a Movie of Today's SDO AIA Solar Imagery — SunPy
 - 46 — Difference Image — SunPy
 - 47 — Transforming MMS FGM Data to GSM — SpacePy (fromCDF, tOverlapHalf, SpaceData.plot, MMS quaternions)

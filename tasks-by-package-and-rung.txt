@@ -12,14 +12,14 @@ HAPI Client [12] (don't anticipate any major changes to the notebooks)
   - 41 [Rung 4] Coordinate Transform with SpacePy (also SpacePy)
   - 50 [Rung 5] Compute OMNI Plasma Beta with PlasmaPy (also PlasmaPy)
 
-pySPEDAS [11] (Updated notebooks expected by March 31)
-  - 5 [Rung 1] Set SPEDAS_DATA_DIR & Import pySPEDAS, PyTplot
+PySPEDAS [11] (Updated notebooks expected by March 31)
+  - 5 [Rung 1] Set SPEDAS_DATA_DIR & Import PySPEDAS
   - 6 [Rung 1] Load and Plot MMS FGM data
   - 19 [Rung 2] Extract Data From tplot Variables
   - 20 [Rung 2] Plot Six Hours of Parker Solar Probe data
-  - 28 [Rung 3] Plot HAPI data with pySPEDAS/PyTplot
-  - 31 [Rung 3] pySPEDAS/PyTplot: Use Simple Analysis Tool
-  - 32 [Rung 3] PyTplot Plot Customization: Line Colors
+  - 28 [Rung 3] Plot HAPI data with PySPEDAS
+  - 31 [Rung 3] PySPEDAS: Use Simple Analysis Tool
+  - 32 [Rung 3] PySPEDAS Plot Customization: Line Colors
   - 33 [Rung 3] Magnetic Field Modeling: T89 Model
   - 34 [Rung 3] Magnetic Field Modeling: T96 model
   - 43 [Rung 4] T89 Field Modeling Versus THEMIS Observations
@@ -68,9 +68,9 @@ PlasmaPy [12] (maintainer feedback from issue #6 applied; re-review pending)
   - 75 [Rung 5] Find Beta-Equals-One Field Strength
 
 Misc. (cross-package or not a PyHC lib) [6]
-  - 11 [Rung 1] Count Closed PyHC Package Issues (HAPI, PlasmaPy, pySPEDAS, SpacePy, SunPy)
-  - 12 [Rung 1] Find PyHC Package Repository Contribution Rules (PlasmaPy, pySPEDAS)
-  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, pySPEDAS, SunPy)
+  - 11 [Rung 1] Count Closed PyHC Package Issues (HAPI, PlasmaPy, PySPEDAS, SpacePy, SunPy)
+  - 12 [Rung 1] Find PyHC Package Repository Contribution Rules (PlasmaPy, PySPEDAS)
+  - 13 [Rung 1] Identify PyHC Package License Types (HAPI, PlasmaPy, PySPEDAS, SunPy)
   - 24 [Rung 2] Find the Citations for PyHC Package Repositories (HAPI, PlasmaPy, SpacePy, SunPy)
   - 37 [Rung 3] Time String Conversions (datetime/pytz/dateutil)
   - 48 [Rung 5] Interpolating Time (HAPI; SpacePy; pandas/NumPy)
